@@ -1,0 +1,29 @@
+# --- laptop server ---
+server/config.json
+server/cache/
+node_modules/
+
+# --- Unity project (created from the VR template at unity/QuestMediaCenter) ---
+unity/*/[Ll]ibrary/
+unity/*/[Tt]emp/
+unity/*/[Oo]bj/
+unity/*/[Bb]uild/
+unity/*/[Bb]uilds/
+unity/*/[Ll]ogs/
+unity/*/[Uu]ser[Ss]ettings/
+unity/*/[Mm]emoryCaptures/
+unity/*/[Rr]ecordings/
+unity/*/.vs/
+unity/*/.idea/
+unity/*/.vscode/
+unity/*/*.csproj
+unity/*/*.sln
+unity/*/*.apk
+unity/*/*.aab
+unity/*/*.unitypackage
+unity/*/crashlytics-build.properties
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+desktop.ini

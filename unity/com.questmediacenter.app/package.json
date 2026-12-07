@@ -1,0 +1,20 @@
+{
+  "name": "com.questmediacenter.app",
+  "version": "1.0.0",
+  "displayName": "Quest Media Center",
+  "description": "Personal VR cinema + music room for Meta Quest. Streams movies (MP4/MKV/WebM) and music (MP3/FLAC/M4A/OGG/WAV) from your laptop over the USB cable, with subtitles (SRT/VTT/ASS + embedded). Run Tools > Media Center > Build Scene after adding it.",
+  "unity": "6000.0",
+  "dependencies": {
+    "com.unity.xr.interaction.toolkit": "3.0.0",
+    "com.unity.inputsystem": "1.7.0",
+    "com.unity.ugui": "2.0.0",
+    "com.unity.modules.video": "1.0.0",
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.unitywebrequest": "1.0.0",
+    "com.unity.modules.unitywebrequestaudio": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0"
+  },
+  "author": {
+    "name": "Quest Media Center"
+  }
+}
